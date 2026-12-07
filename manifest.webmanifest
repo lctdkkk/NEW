@@ -1,0 +1,16 @@
+{
+  "id": ".",
+  "name": "かんたん — Belajar Bahasa Jepang",
+  "short_name": "かんたん",
+  "description": "Belajar bahasa Jepang dari nol dengan materi, kosakata, kanji, dan latihan.",
+  "lang": "id",
+  "start_url": "./app.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b0e14",
+  "theme_color": "#0b0e14",
+  "icons": [
+    { "src": "./icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
